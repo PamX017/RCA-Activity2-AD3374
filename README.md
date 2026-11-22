@@ -1,7 +1,7 @@
 # CIE 2 - Activity 2: Binary Classification with Logistic Regression
 
 **Student Name:** Pranav Ramesh Shewale  
-**Roll Number:** [AD3376]  
+**Roll Number:** [AD3374]  
 **Course:** Regression and Classification Algorithms (T.Y. B.Tech AI & DS, Semester V)  
 **Department:** Artificial Intelligence & Data Science, Zeal College of Engineering and Research, Pune  
 **Submission GitHub ID:** [https://github.com/complexiota](https://github.com/complexiota)
